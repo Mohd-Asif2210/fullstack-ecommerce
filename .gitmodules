@@ -1,0 +1,6 @@
+[submodule "ecommerce-frontend"]
+	path = ecommerce-frontend
+	url = https://github.com/Mohd-Asif2210/ecommerce-frontend.git
+[submodule "ecommerce-backend"]
+	path = ecommerce-backend
+	url = https://github.com/Mohd-Asif2210/ecommerce-backend.git
